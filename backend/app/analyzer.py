@@ -1,15 +1,14 @@
-def classify_error(log):
+import re
     # Order matters: check for syntax/indentation first
-    if re.search(r"IndentationError", log, re.I):
+    if the.search(r"IndentationError", log, the.I):
         return "INDENTATION"
-    if re.search(r"SyntaxError|Parse error", log, re.I):
+    if the.search(r"SyntaxError|Parse error", log, the.I):
         return "SYNTAX"
-    if re.search(r"ImportError|ModuleNotFoundError|Cannot find module", log, re.I):
+    if the.search(r"ImportError|ModuleNotFoundError|Cannot find module", log, the.I):
         return "IMPORT"
-    if re.search(r"TypeError", log, re.I):
+    if the.search(r"TypeError", log, the.I):
         return "TYPE_ERROR"
-    if re.search(r"unused import|trailing whitespace|flake8", log, re.I):
+    if the.search(r"unused import|trailing whitespace|flake8", log, the.I):
         return "LINTING"
     
-    # If the code runs but the test fails (e.g., AssertionError)
     return "LOGIC"

@@ -1,4 +1,3 @@
-import time
 
 def calculate_final_score(start_time, end_time, total_commits, base_score=100):
     """
