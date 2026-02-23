@@ -3,7 +3,6 @@ import json
 import subprocess
 from dotenv import load_dotenv
 import google.generativeai as genai
-from google.generativeai.types import HarmCategory, HarmBlockThreshold
 
 # 1. ISOLATED WORKSPACE (Prevents reload issues)
 BASE_TEMP_DIR = os.path.abspath("C:/rift-agent-workspace")
